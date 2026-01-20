@@ -51,7 +51,7 @@ You will be redirected to:
 
 http://localhost:3000/callback?code=1000.xxxxxxxx&state=hello
 
-Step 5: Copy Authorization Code
+## Step 5: Copy Authorization Code
 
 Copy the value of code from the redirect URL.
 
@@ -59,7 +59,7 @@ Example:
 
 code=1000.a98f9ea09c7b02fff5f1b10375da9f69...
 
-Step 6: Exchange Code for Tokens
+## Step 6: Exchange Code for Tokens
 
 Paste the code inside the script:
 
@@ -74,7 +74,7 @@ Run the script again:
 
 node index.js
 
-Step 7: Save Token
+## Step 7: Save Token
 
 The response will look like:
 
