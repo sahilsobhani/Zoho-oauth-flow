@@ -24,7 +24,8 @@ ZOHO_REDIRECT_URI=http://localhost:3000/callback
 
 ## Step 3: install axios dotenv
 
-```npm install axios dotenv
+```
+npm install axios dotenv
 ```
 
 ## Step 4: Generate Authorization URL
